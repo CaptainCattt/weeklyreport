@@ -1,1 +1,1 @@
-GOOGLE_SHEETS = "https://docs.google.com/spreadsheets/d/1UFf_BRP09TVG9OdGyfhe5OnedkG04hy-LisxefLyMt0/edit?usp=sharing"
+GOOGLE_SHEETS = "https://docs.google.com/spreadsheets/d/1VSafhyWy7evrTQ4sLXLJxygj6ZkcNZML03nMn8xsYDg/edit?gid=2061569687#gid=2061569687"
