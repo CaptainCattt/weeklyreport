@@ -1,4 +1,3 @@
-from google_sheets import GOOGLE_SHEETS
 import streamlit as st
 import pandas as pd
 import plotly.express as px
