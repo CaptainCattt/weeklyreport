@@ -208,7 +208,7 @@ def run(platform: str):
                 with result_box:
                     with st.spinner("⏳ Đang ghi dữ liệu..."):
                         spreadsheet = client.open_by_url(
-                            st.secrets["login"]["GOOGLE_SHEETS"])
+                            st.secrets["google"]["GOOGLE_SHEETS"])
                         worksheet = spreadsheet.worksheet("1. Analyst Tiktok")
                         existing_data = worksheet.get_all_values()
                         next_row_index = None
@@ -299,7 +299,7 @@ def run(platform: str):
                 with result_box:
                     with st.spinner("⏳ Đang ghi dữ liệu..."):
                         spreadsheet = client.open_by_url(
-                            st.secrets["login"]["GOOGLE_SHEETS"])
+                            st.secrets["google"]["GOOGLE_SHEETS"])
                         worksheet_sp = spreadsheet.worksheet(
                             "2. Analyst Shopee")
                         existing_data_sp = worksheet_sp.get_all_values()
