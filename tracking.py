@@ -207,7 +207,8 @@ def run(platform: str):
             if st.button("📤 Ghi dữ liệu doanh thu vào Google Sheet"):
                 with result_box:
                     with st.spinner("⏳ Đang ghi dữ liệu..."):
-                        spreadsheet = client.open_by_url(GOOGLE_SHEETS)
+                        spreadsheet = client.open_by_url(
+                            st.secrets["login"]["GOOGLE_SHEETS"])
                         worksheet = spreadsheet.worksheet("1. Analyst Tiktok")
                         existing_data = worksheet.get_all_values()
                         next_row_index = None
