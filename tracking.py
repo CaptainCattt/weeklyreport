@@ -298,7 +298,8 @@ def run(platform: str):
             if st.button("📤 Ghi dữ liệu doanh thu vào Google Sheet"):
                 with result_box:
                     with st.spinner("⏳ Đang ghi dữ liệu..."):
-                        spreadsheet = client.open_by_url(GOOGLE_SHEETS)
+                        spreadsheet = client.open_by_url(
+                            st.secrets["login"]["GOOGLE_SHEETS"])
                         worksheet_sp = spreadsheet.worksheet(
                             "2. Analyst Shopee")
                         existing_data_sp = worksheet_sp.get_all_values()
